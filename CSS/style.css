@@ -1,0 +1,51 @@
+/* 1 .configuração de reset (Zera margem, espaçamento, borda) */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: #263138;
+    padding-top: 70px;
+
+    font-family: 'Montserrat' sans-serif;
+    width: 100%;
+    font-size: 20px;
+}
+
+.menu{
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+
+    padding: 24px 80px;
+    width: 100%;
+}
+
+#nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+
+}
+
+#nav-menu a{
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+
+}
+#nav-menu a:hover{
+    color: red;
+}
+
+
